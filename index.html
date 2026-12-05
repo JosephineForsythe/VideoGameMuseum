@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pixel Museum | Video Game Museum</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111522;
+  color: #f5f2e9;
+}
+header {
+  background: #1c2335;
+  padding: 25px;
+  text-align: center;
+  border-bottom: 2px solid #d5a84c;
+}
+header h1 { color: #e8bd62; margin: 0; }
+nav { margin-top: 15px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+}
+nav a:hover { color: #e8bd62; }
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg,#263c42,#24213d,#4a2835);
+}
+.hero h2 { font-size: 42px; margin-bottom: 15px; }
+.hero p { color: #ddd; font-size: 18px; }
+main { max-width: 1100px; margin: auto; padding: 35px 20px; }
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 25px;
+}
+.card {
+  background: #20283b;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #3b465c;
+  transition: transform .2s;
+}
+.card:hover { transform: translateY(-6px); }
+.art {
+  height: 190px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 85px;
+}
+.farm { background: linear-gradient(135deg,#477d48,#b4a44c); }
+.knight { background: linear-gradient(135deg,#101c38,#52648a); }
+.horror { background: linear-gradient(135deg,#411b25,#111); }
+.card-content { padding: 20px; }
+.card h3 { color: #e8bd62; }
+.card p { line-height: 1.6; color: #d1d5df; }
+.card a {
+  display: inline-block;
+  padding: 11px 18px;
+  background: #d5a84c;
+  color: #151a27;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.card a:hover { background: #f0cc7d; }
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #1c2335;
+  color: #aaa;
+  margin-top: 30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🎮 PIXEL MUSEUM</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="game1.html">Stardew Valley</a>
+    <a href="game2.html">Hollow Knight</a>
+    <a href="game3.html">Dead by Daylight</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Welcome to the Video Game Museum</h2>
+  <p>Explore three amazing games that offer unforgettable adventures.</p>
+  <p>Discover their worlds, characters, stories, and gameplay.</p>
+</section>
+
+<main>
+  <h2>Featured Games</h2>
+  <p>Choose a game below to explore its exhibit.</p>
+
+  <section class="games">
+
+    <article class="card">
+      <div class="art farm">🌻</div>
+      <div class="card-content">
+        <h3>Stardew Valley</h3>
+        <p>Build a farm, meet interesting characters, explore caves, and create your own peaceful life in the countryside.</p>
+        <a href="game1.html">Explore Exhibit →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="art knight">🗡️</div>
+      <div class="card-content">
+        <h3>Hollow Knight</h3>
+        <p>Explore a mysterious underground kingdom filled with dangerous enemies, challenging bosses, and secrets.</p>
+        <a href="game2.html">Explore Exhibit →</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="art horror">☠️</div>
+      <div class="card-content">
+        <h3>Dead by Daylight</h3>
+        <p>Experience a terrifying multiplayer horror game where survivors must escape a deadly killer.</p>
+        <a href="game3.html">Explore Exhibit →</a>
+      </div>
+    </article>
+
+  </section>
+</main>
+
+<footer>
+  <p>Pixel Museum | A Celebration of Video Games</p>
+  <p>Created for a Web Design Project</p>
+</footer>
+
+</body>
+</html>
